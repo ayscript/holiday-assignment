@@ -1,0 +1,42 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- Python ---
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Environment Variables (IMPORTANT: Never commit secrets)
+.env
+.env.local
+
+# Distribution / Builds
+build/
+dist/
+*.egg-info/
+
+# --- Node.js / JavaScript ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js specific
+.next/
+out/
+
+# React specific
+build/
+
+# --- Databases ---
+*.sqlite3
+*.db
